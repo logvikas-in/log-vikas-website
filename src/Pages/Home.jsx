@@ -33,8 +33,9 @@ function Home() {
 
             <div className="home-route-content">
               <h2>Training & Consulting</h2>
-              <p>Build capabilities. Transform performance.</p>
-
+<p className="home-card-tagline">
+  Build capabilities. Transform performance.
+</p>
               <Link to="/training" className="home-route-button">
                 Explore Training ↗
               </Link>
@@ -49,7 +50,9 @@ function Home() {
 
             <div className="home-route-content">
               <h2>Marketing Solutions</h2>
-              <p>Build your presence. Grow your business.</p>
+            <p className="home-card-tagline">
+  Build your presence. Grow your business.
+</p>
 
               <Link to="/marketing" className="home-route-button">
                 Explore Marketing ↗
