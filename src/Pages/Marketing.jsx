@@ -78,6 +78,7 @@ function Marketing() {
             muted={isMuted}
             loop
             playsInline
+            disablePictureInPicture
             preload="auto"
             onPlaying={() => setShowFallback(false)}
             onPause={() => setShowFallback(true)}
