@@ -40,13 +40,23 @@ function Footer() {
         </div>
 
         {/* CONTACT */}
-        <div className="footer-column">
-          <h3>Get in Touch</h3>
-          <p>Have a project or learning requirement?</p>
-          <Link to="/lets-talk" className="footer-contact-button">
-            Let's Talk ↗
-          </Link>
-        </div>
+       
+<div className="footer-column">
+  <h3>Get in Touch</h3>
+  <p>Have a project or learning requirement?</p>
+
+  <div className="footer-contact-details">
+    <a href="tel:+918384054797">📞 +91 83840 54797</a>
+    <a href="tel:+917303761417">📞 +91 73037 61417</a>
+    <a href="mailto:logvikas.india@gmail.com">
+      ✉ logvikas.india@gmail.com
+    </a>
+  </div>
+
+  <Link to="/lets-talk" className="footer-contact-button">
+    Let's Talk ↗
+  </Link>
+</div>
 
       </div>
 

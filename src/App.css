@@ -5248,3 +5248,20 @@ body,
 .marketing-route .home-route-image > span {
   z-index: 2;
 }
+
+/* FOOTER CONTACT DETAILS */
+.footer-contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 15px 0 20px;
+}
+.footer-contact-details a {
+  color: #E0E9E8;
+  text-decoration: none;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.footer-contact-details a:hover {
+  color: #39C4AB;
+}
