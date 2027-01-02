@@ -15,11 +15,7 @@ function Footer() {
   className="footer-logo"
 />
 
-          <p className="footer-tagline">
-            Developing People for a Better Tomorrow.
-          </p>
-
-          <p>
+         <p>
             We learn. We grow. We help others grow.
           </p>
         </div>
