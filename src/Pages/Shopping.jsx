@@ -26,19 +26,17 @@ function Shopping() {
           COMING SOON
         </div>
 
-        <p className="shopping-description">
-          Discover amazing products from Indian brands.
-          Something special is being prepared for you.
-        </p>
-
-        <p className="shopping-tagline">
-          Supporting Indian Brands & Sustainable Choices.
-        </p>
+        <div className="shopping-trust">
+  <span>🇮🇳 Proudly Indian</span>
+  <span>•</span>
+  <span>🌿 Sustainable Choices</span>
+  <span>•</span>
+  <span>🛍️ Discover Local Brands</span>
+</div>
 
         <Link to="/" className="shopping-home-button">
           Back to Home ↗
         </Link>
-
       </section>
     </main>
   );
