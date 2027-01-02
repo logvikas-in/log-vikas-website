@@ -5230,3 +5230,21 @@ body,
   display: block;
   margin-bottom: 15px;
 }
+/*Marketing card overlay  */
+.marketing-route .home-route-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 25%,
+    rgba(6, 20, 38, 0.45) 55%,
+    rgba(6, 20, 38, 0.92) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.marketing-route .home-route-image > span {
+  z-index: 2;
+}
