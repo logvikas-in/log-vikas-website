@@ -18,7 +18,7 @@ const expertise = [
     number: "03",
     title: "Communication & Behavioural Skills",
     description: "Connect, influence, collaborate",
-    icon: "☏",
+    icon: "🗣️",
   },
   {
     number: "04",
@@ -30,7 +30,7 @@ const expertise = [
     number: "05",
     title: "POSH & Workplace Readiness",
     description: "Build respectful workplaces",
-    icon: "✓",
+    icon: "✋",
   },
   {
     number: "06",
@@ -98,8 +98,19 @@ function Training() {
 
       </section>
 
-      <section className="training-expertise">
+            <section style={{ width: '100%', padding: '20px 0 28px' }}>
+        <video
+          src="/videos/esteemed-clients.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          style={{ width: '94%', maxWidth: '1200px', display: 'block', height: 'auto', margin: '0 auto', borderRadius: '16px' }}
+          aria-label="Some of Our Esteemed Clients"
+        />
+      </section>
 
+      <section className="training-expertise">
         <h2>
           <span></span>
           Explore Our Expertise
